@@ -95,4 +95,4 @@
 ````
 
 * `<link rel="stylesheet" href="불러올파일경로">`
-`<link rel="stylesheet" href="external.css">`
+* `<link rel="stylesheet" href="external.css">`
