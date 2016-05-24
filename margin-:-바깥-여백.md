@@ -17,19 +17,17 @@
 </body>
 </html>
 ````
-box 가운데 정렬 : 0 auto ; 1 2 1 2 
-양옆 = auto
-top bottom = margin=0px
+* box가 가운데로 정렬 : (margin:0 auto) ; border의 규칙처럼 적용이 된다.(1, 2, 1, 2) : 양옆 = auto
+* top과 bottom = margin = 0px
+* 1000고정값있으니 유지
+* 나머지는 auto로 자동으로 채우기때문에 width값이 구체적으로 있어야함
 
-1000고정값있으니 유지
-나머지는 auto로 자동으로 채우기
-때문에 width값이 구체적으로 있어야함
+***
 
+* margin의 종류
+1. margin ;
+2. margin-top ;
+3. margin-left ;
+4. margin-right ;
+5. margin-bottom ;
 
--------------
-margin ;
-margin-top ;
-margin-left ;
-margin-right ;
-margin-bottom ;
-margin의 property ;
