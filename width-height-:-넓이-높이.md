@@ -13,7 +13,7 @@
 바디는 기본적으로 8px 여백을 가지고 있음
 
 ````
-
+````
 div{ border: 1px #F00 solid;
          width: 100% ;
          margin: 100px; }
