@@ -33,3 +33,4 @@
 
 * `<link rel="stylesheet" href="불러올파일경로">`
 * `<link rel="stylesheet" href="external.css">`
+* 스타일안에 {w100+h100+over+bg } + tap 하면 자동생성
