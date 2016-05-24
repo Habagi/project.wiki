@@ -1,0 +1,5 @@
+1. [[ width : 넓이 ]]
+2. [[ height : 높이 ]]
+3. [[ padding : 안쪽 여백 ]]
+4. [[ border : 테두리선 ]]
+5. [[ margin : 바깥 여백 ]]
