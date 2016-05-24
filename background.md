@@ -115,13 +115,14 @@ ex) background-repeat : repeat-x
 * background - position 
 * 사진만 position 사용가능하다.
 * 위치 조절 예시
-1. background-position: -200px -200px
-2. background-position: 200px 200px
-3. background-position:right bottom;
-4. background-position:center top;
-5. background-position:50%;
-6. background-position:70% 30%;
-7. background-position:center bottom 20px;
+
+1.  background-position: -200px -200px
+2.  background-position: 200px 200px
+3.  background-position:right bottom;
+4.  background-position:center top;
+5.  background-position:50%;
+6.  background-position:70% 30%;
+7.  background-position:center bottom 20px;
 
 
 * background-size: cover : 가로길이에 꽉 채워준다.
