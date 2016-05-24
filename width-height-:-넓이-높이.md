@@ -71,8 +71,8 @@ height는 html {height : 100%}주면
 
 
 * height도 auto가 존재한다. 그러나 width와는 조금 다른 개념이다.
-> `width는 부모만큼`
-> `height는 컨텐츠만큼`
+* > `width는 부모만큼`
+* > `height는 컨텐츠만큼`
 
 
 ***
