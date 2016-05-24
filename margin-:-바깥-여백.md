@@ -1,4 +1,4 @@
----------------------
+````
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -16,7 +16,7 @@
 
 </body>
 </html>
-
+````
 box 가운데 정렬 : 0 auto ; 1 2 1 2 
 양옆 = auto
 top bottom = margin=0px
