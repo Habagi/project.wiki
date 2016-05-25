@@ -61,7 +61,7 @@
 </html>
 ````
 
-Float2
+##Float2
 ````
 <!DOCTYPE html>
 <html lang="en">
@@ -90,4 +90,66 @@ Float2
 </body>
 </html>
 ````
+##Float3
+````
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>float3</title>
+    <style media="screen">
+    .section1 {border: 1px #F00 solid;overflow: hidden; }
+    .box1 {width: 49%;  height:300px; border: 1px #F00 solid; float: left;}
+    .box2 {width: 49%;  height:300px; border: 1px #F00 solid; float: right;}
+    .section2 {border: 5px blue solid; margin-top: 320px; }
+    </style>
+</head>
+<body>
+    <div class="section1">
+            <div class="box1">
+                box1
+            </div>
+            <div class="box2">
+                box2
+            </div>
+     </div>
+     <div class="section2">
+        didksjdfiow ejkladsiddddd
+     </div>
 
+</body>
+</html>
+````
+##Float4
+````
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>float3단레이아웃</title>
+    <style>
+        div{border: 1px #F00 solid;height: 80px;}
+        .left {width: 100px;float: left;}
+        .right {width :100px; float : right;}
+        .center {margin:0 110px;}
+
+    </style>
+</head>
+<body>
+    <div class="left">
+    left
+    </div>
+
+    <div class="right">
+    right
+    </div>
+
+    <div class="center">
+    center 순서를 바꿔주면 된다.
+    </div>
+
+
+
+</body>
+</html>
+````
